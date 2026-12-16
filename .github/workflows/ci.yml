@@ -23,6 +23,8 @@ jobs:
           python -m pip show pytest
           python -m pip list
       - name: tests
+        working-directory: topics/phase3/nginx
+
         env:
           Database_URL: randomurl
         run: python -m pytest -v
